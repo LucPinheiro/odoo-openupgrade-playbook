@@ -102,5 +102,6 @@ Resumen de incidencias reales encontradas durante este proyecto de migración y 
 
 ## 📚 Referencias
 
-* [Documentación oficial de OpenUpgrade](https://github.io)
-* [Repositorio oficial OCA/OpenUpgrade](https://github.com)
+* [Documentación oficial de OpenUpgrade](https://oca.github.io/OpenUpgrade/)
+* [Repositorio oficial OCA/OpenUpgrade](https://github.com/OCA/OpenUpgrade)
+
