@@ -8,9 +8,10 @@ Este repositorio contiene el procedimiento paso a paso para migrar bases de dato
 
 ## 📋 Requisitos Previos
 
-1. **Cobertura:** Verifica que los módulos estándar instalados estén soportados en la matriz de cobertura de [OpenUpgrade](https://github.io).
-2. **Módulos propios y de terceros:** Deben estar migrados previamente al código de la versión destino.
-3. **Arquitectura:** Desde Odoo 14.0+, OpenUpgrade funciona mediante dos módulos (`openupgrade_framework` y `openupgrade_scripts`) sobre el código oficial de Odoo destino.
+1. **Cobertura:** Verifica que los módulos estándar instalados estén soportados en la matriz de cobertura de [OpenUpgrade (OCA)](https://github.io).
+2. **Módulos propios y de terceros:** Deben estar migrados previamente al código de la versión destino (revisa también los repositorios de la [Odoo Community Association en GitHub](https://github.com)).
+3. **Arquitectura:** Desde Odoo 14.0+, OpenUpgrade funciona mediante dos módulos (`openupgrade_framework` y `openupgrade_scripts`) alojados en el repositorio oficial [OCA/OpenUpgrade](https://github.com/OpenUpgrade) sobre el código oficial de Odoo destino.
+
 
 ---
 
